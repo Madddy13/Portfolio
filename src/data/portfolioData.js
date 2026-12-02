@@ -1,4 +1,4 @@
-import profilePhoto from '../media/431-260243120038-PGCP-AC-Feb2026Batch.jpeg';
+import profilePhoto from '../media/Madhavportfolioimage.png';
 import resumePdf from '../media/resume selfmade 1.pdf';
 export const portfolioData = {
   //PERSONAL INFO

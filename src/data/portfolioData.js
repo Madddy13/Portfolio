@@ -1,7 +1,7 @@
 import profilePhoto from '../media/431-260243120038-PGCP-AC-Feb2026Batch.jpeg';
 import resumePdf from '../media/resume selfmade 1.pdf';
 export const portfolioData = {
-  // 1. PERSONAL INFO & HERO
+  //PERSONAL INFO
   personal: {
     brandShort: 'M>',
     name: 'Madhav Saxena',
@@ -13,8 +13,6 @@ export const portfolioData = {
       'I build backend and full-stack applications — designing Spring Boot REST APIs and microservices, modelling MySQL databases, and shipping clean React interfaces on top of them.',
     photoUrl:"src/media/431-260243120038-PGCP-AC-Feb2026Batch.jpeg",
   },
-
-  // 2. CONTACT & SOCIAL LINKS (Update LinkedIn, GitHub, and Resume links)
   contact: {
     email: 'saxenamadhav2004@gmail.com',
     phone: '6307527450',
@@ -23,7 +21,7 @@ export const portfolioData = {
     resumeUrl:"src/media/resume selfmade 1.pdf",
   },
 
-  // 3. PROJECTS
+  //PROJECTS
   projects: [
     {
       id: 'freelance-platform',
@@ -39,7 +37,7 @@ export const portfolioData = {
         'Structured services using Microservices, API Gateway, and Eureka Service Discovery for service management.',
       ],
       techStack: ['Java', 'Spring Boot', 'React.js', 'MySQL', 'JWT', 'Microservices', 'API Gateway', 'Eureka'],
-      // Preview card details shown on the left side of the project card
+ 
       preview: {
         header: 'Platform Architecture',
         nodes: [
@@ -79,7 +77,7 @@ export const portfolioData = {
     },
   ],
 
-  // 4. TECHNICAL SKILLS
+  //TECHNICAL SKILLS
   skills: [
     {
       category: 'Programming Languages',
@@ -107,7 +105,7 @@ export const portfolioData = {
     },
   ],
 
-  // 5. TIMELINE (Position of Responsibility & Education)
+
   timeline: [
     {
       number: '01',
@@ -120,7 +118,7 @@ export const portfolioData = {
         'Specialized in Core Java, J2EE, Spring Boot, Microservices, React.js, and relational databases (MySQL / Oracle).',
         'Built end-to-end full-stack applications with REST APIs, JWT security, and service discovery.',
       ],
-      tags: ['Java', 'Spring Boot', 'Microservices', 'React.js', 'MySQL'],
+      tags: ['C++', 'MySQL', 'Core Java', 'Web Java','J2EE','Data Structures and Algorithms', 'React.js', 'Node.js','C#, .NET','SpringBoot', 'Microservices'],
     },
     {
       number: '02',
@@ -138,7 +136,6 @@ export const portfolioData = {
     },
   ],
 
-  // Earlier schooling shown compactly below the main timeline
   schooling: [
     {
       degree: 'Secondary (10th)',
@@ -154,7 +151,7 @@ export const portfolioData = {
     },
   ],
 
-  // 6. ACHIEVEMENTS
+  //ACHIEVEMENTS
   achievements: [
     {
       year: '2023',

@@ -1,11 +1,5 @@
 import profilePhoto from '../media/431-260243120038-PGCP-AC-Feb2026Batch.jpeg';
 import resumePdf from '../media/resume selfmade 1.pdf';
-
-// ============================================================================
-// EDIT THIS FILE TO UPDATE YOUR PORTFOLIO CONTENT
-// Every text, link, project, skill, and education item comes from here.
-// ============================================================================
-
 export const portfolioData = {
   // 1. PERSONAL INFO & HERO
   personal: {
@@ -17,8 +11,7 @@ export const portfolioData = {
     location: 'Pune, India',
     summary:
       'I build backend and full-stack applications — designing Spring Boot REST APIs and microservices, modelling MySQL databases, and shipping clean React interfaces on top of them.',
-    // Optional: put a photo in public/profile.jpg and set photoUrl: '/profile.jpg'
-    photoUrl: profilePhoto,
+    photoUrl:"src/media/431-260243120038-PGCP-AC-Feb2026Batch.jpeg",
   },
 
   // 2. CONTACT & SOCIAL LINKS (Update LinkedIn, GitHub, and Resume links)
@@ -27,8 +20,7 @@ export const portfolioData = {
     phone: '6307527450',
     linkedin: 'https://www.linkedin.com/in/madhavsaxena1304/',
     github: 'https://github.com/Madddy13',
-    // Optional: put your PDF in public/Madhav_Saxena_Resume.pdf and set '/Madhav_Saxena_Resume.pdf'
-    resumeUrl: resumePdf,
+    resumeUrl:"src/media/resume selfmade 1.pdf",
   },
 
   // 3. PROJECTS

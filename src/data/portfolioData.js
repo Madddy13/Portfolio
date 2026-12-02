@@ -47,7 +47,7 @@ export const portfolioData = {
           { label: 'Spring Boot Services + MySQL', tag: 'REST APIs & Data' },
         ],
       },
-      repoUrl: '',
+      repoUrl: 'https://github.com/Madddy13/Freelancing-Collaboration-Platform.git',
       liveUrl: '',
     },
     {
@@ -72,7 +72,7 @@ export const portfolioData = {
           { label: 'MySQL Persistence', tag: 'Reporting' },
         ],
       },
-      repoUrl: '',
+      repoUrl: 'https://github.com/Madddy13/IncidentManagementPortal.git',
       liveUrl: '',
     },
   ],

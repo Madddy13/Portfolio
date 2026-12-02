@@ -11,14 +11,14 @@ export const portfolioData = {
     location: 'Pune, India',
     summary:
       'I build backend and full-stack applications — designing Spring Boot REST APIs and microservices, modelling MySQL databases, and shipping clean React interfaces on top of them.',
-    photoUrl:"src/media/431-260243120038-PGCP-AC-Feb2026Batch.jpeg",
+    photoUrl:"src/media/Madhavportfolioimage.png",
   },
   contact: {
     email: 'saxenamadhav2004@gmail.com',
     phone: '6307527450',
     linkedin: 'https://www.linkedin.com/in/madhavsaxena1304/',
     github: 'https://github.com/Madddy13',
-    resumeUrl:"src/media/resume selfmade 1.pdf",
+    resumeUrl: "src/media/resume selfmade 1.pdf",
   },
 
   //PROJECTS

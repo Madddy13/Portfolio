@@ -1,5 +1,5 @@
 import profilePhoto from '../media/Madhavportfolioimage.png';
-import resumePdf from '../media/resume selfmade 1.pdf';
+import resumePdf from '../media/Madhav_Resume.pdf';
 export const portfolioData = {
   //PERSONAL INFO
   personal: {

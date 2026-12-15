@@ -7,7 +7,7 @@ export const portfolioData = {
     name: 'Madhav Saxena',
     role: 'Software Developer',
     availability: 'OPEN TO SOFTWARE DEVELOPMENT OPPORTUNITIES',
-    tagline: 'Java · Spring Boot · Microservices · React.js · MySQL',
+    tagline: 'Java · Spring Boot · Microservices · React.js · MySQL · Open to Learn new TechStack',
     location: 'Pune, India',
     summary:
       'I build backend and full-stack applications — designing Spring Boot REST APIs and microservices, modelling MySQL databases, and shipping clean React interfaces on top of them.',

@@ -26,11 +26,12 @@ export const portfolioData = {
     {
       id: 'freelance-platform',
       badge: 'FULL-STACK · MICROSERVICES',
-      title: 'Freelancing Collaboration Platform',
+      title: 'Freelancing Collaboration Platform (COLLABLANCE)',
       subtitle: 'Project Marketplace & Team Workspace',
       description:
         'A full-stack platform where clients post projects and freelancers apply, collaborate, share files, manage tasks, and track progress behind role-based JWT authentication.',
       highlights: [
+        'In Collablance Client can post two types of projects- TEAM PROJECT or INDIVIDUAL PROJECT',
         'Implemented JWT authentication and role-based access control for Admin, Client, and Freelancer users.',
         'Developed REST APIs using Spring Boot for user, project, application, and collaboration management.',
         'Built team collaboration, task management, file sharing, and progress tracking features.',
